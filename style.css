@@ -1,0 +1,88 @@
+/* Configurações Gerais */
+body {
+    background-color: #05050a; /* Preto com um leve toque azulado */
+    color: #cfd8dc; 
+    font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    height: 100vh;
+    margin: 0;
+}
+
+/* Títulos */
+h1 {
+    color: #7b61ff; /* Roxo Azulado Neon */
+    text-shadow: 0 0 10px #7b61ff, 0 0 25px #512bd4; 
+    font-size: 2.8rem;
+    margin-bottom: 5px;
+}
+
+h2 {
+    color: #4d4dff; /* Azul Neon */
+    font-size: 1.1rem;
+    letter-spacing: 1px;
+}
+
+p {
+    max-width: 450px;
+    text-align: center;
+    color: #90a4ae;
+    font-size: 0.95rem;
+}
+
+/* Campo de entrada (Input) */
+input[type="number"] {
+    background-color: #10101a;
+    border: 2px solid #512bd4;
+    border-radius: 8px;
+    color: #fff;
+    padding: 12px;
+    font-size: 1.1rem;
+    width: 200px;
+    text-align: center;
+    outline: none;
+    transition: all 0.3s ease;
+    margin: 20px 0;
+}
+
+input[type="number"]:focus {
+    border-color: #7b61ff;
+    box-shadow: 0 0 15px rgba(123, 97, 255, 0.5);
+}
+
+/* Botão Chutar */
+button {
+    background: linear-gradient(45deg, #512bd4, #7b61ff);
+    color: white;
+    border: none;
+    padding: 12px 30px;
+    font-size: 1rem;
+    font-weight: 800;
+    border-radius: 50px; /* Botão mais arredondado */
+    cursor: pointer;
+    text-transform: uppercase;
+    box-shadow: 0 4px 15px rgba(81, 43, 212, 0.4);
+    transition: 0.3s;
+}
+
+button:hover {
+    box-shadow: 0 0 25px #7b61ff;
+    transform: translateY(-2px);
+    filter: brightness(1.2);
+}
+
+/* Mensagens */
+#resultado {
+    font-size: 1.3rem;
+    margin-top: 25px;
+    color: #ffffff;
+    text-shadow: 0 0 5px rgba(255, 255, 255, 0.5);
+}
+
+#tentativas-restantes {
+    color: #4d4dff;
+    font-weight: bold;
+    margin-top: 10px;
+}
